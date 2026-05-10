@@ -1,0 +1,13 @@
+# Core dependencies for the SDSC8007 Event Recommendation code
+# (Consolidated from prior code_package snapshot for reproducibility.)
+pandas
+numpy
+scikit-learn
+catboost
+lightgbm
+torch
+matplotlib
+
+# Optional / experiment-specific
+scipy
+networkx

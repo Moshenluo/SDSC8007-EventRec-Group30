@@ -1,0 +1,21 @@
+data/
+archive/
+catboost_info/
+__pycache__/
+*.pyc
+
+SDSC8007_CourseSubmission_EventRec_20260505.zip
+
+output/submission_package/
+output/*.zip
+output/doc/*.docx
+output/doc/*Speech_Script*.docx
+output/doc/*Speech_Script*.pdf
+
+outputs/*.csv
+outputs/eda_figures/
+outputs/ppt_figures/
+
+EXPERIMENT_NOTES.md
+PROJECT_KICKOFF.md
+Mini Project Instruction.pdf

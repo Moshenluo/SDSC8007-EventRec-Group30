@@ -1,0 +1,43 @@
+SDSC8007 Event Recommendation - Verified Final Summary
+=====================================================
+Date: 2026-05-08
+Validation: 5-fold GroupKFold by user
+Primary metric: MAP@200
+
+Retained results
+----------------
+Logistic Regression baseline
+- ROC-AUC: 0.6493
+- MAP@200: 0.5951
+- Command: python scripts/models/tabular/baseline/train.py --folds 5 --model logreg
+
+CatBoost default
+- ROC-AUC: 0.7835
+- MAP@200: 0.7208
+- Command: python scripts/models/tabular/baseline/train.py --folds 5 --model catboost
+
+CatBoost tuned
+- ROC-AUC: 0.7858
+- MAP@200: 0.7250
+- Command: python scripts/models/tabular/baseline/train.py --folds 5 --model catboost --iterations 500 --depth 8 --learning-rate 0.03 --l2-leaf-reg 3
+
+LightGBM tuned
+- ROC-AUC: 0.7813
+- MAP@200: 0.7207
+- Source: current rerun inside scripts/models/ensemble/weighted_blend/final_blend_tuned.py
+
+Final weighted blend
+- Weights: 0.50 CatBoost + 0.50 LightGBM
+- ROC-AUC: 0.7884
+- MAP@200: 0.7320
+- Command: python scripts/models/ensemble/weighted_blend/final_blend_tuned.py
+
+Submission artifact
+-------------------
+- File: outputs/submission_best.csv
+- Command: python scripts/submission/make_submission_blend.py
+
+Reference
+---------
+- Saved public leaderboard top score: 0.72876
+- Current rerun blend score: 0.7320
