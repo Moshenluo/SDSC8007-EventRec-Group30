@@ -299,6 +299,10 @@ The main code is organized under `src/` and `scripts/`.
 
 The verified runtime environment for the final rerun was Windows with Python 3.12.
 
+Public code repository:
+
+`https://github.com/Moshenluo/SDSC8007-EventRec-Group30`
+
 | Path | Purpose |
 | --- | --- |
 | `src/eventrec/data.py` | Data loading and table preparation |
